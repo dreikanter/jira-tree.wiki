@@ -1,7 +1,7 @@
 Get all Epics:
 
 ```
-issuetype = Epic AND status in ("In Progress", "To Do") ORDER BY priority, updated DESC
+issuetype = Epic AND status in ("In Progress", "To Do")
 ```
 
 Get all tasks for the list of Epics:
